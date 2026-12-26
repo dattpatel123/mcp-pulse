@@ -1,0 +1,99 @@
+{
+  "trajectories": 180,
+  "tool_calls": 528,
+  "mode": "offline output checks + rules",
+  "any_failure": {
+    "tp": 96,
+    "fp": 12,
+    "tn": 48,
+    "fn": 24,
+    "precision": 0.888889,
+    "recall": 0.8,
+    "false_positive_rate": 0.2
+  },
+  "per_class": {
+    "LOOP_DETECTED": {
+      "tp": 24,
+      "fp": 12,
+      "tn": 132,
+      "fn": 12,
+      "precision": 0.666667,
+      "recall": 0.666667,
+      "false_positive_rate": 0.083333
+    },
+    "HALLUCINATED_PARAM": {
+      "tp": 24,
+      "fp": 0,
+      "tn": 156,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "SCHEMA_DRIFT": {
+      "tp": 24,
+      "fp": 0,
+      "tn": 156,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "TOOL_ERROR": {
+      "tp": 12,
+      "fp": 0,
+      "tn": 168,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "TOOL_FAILURE_SILENT": {
+      "tp": 12,
+      "fp": 0,
+      "tn": 168,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    }
+  },
+  "errors": [
+    "shipment-poll",
+    "shipment-slow-stuck",
+    "shipment-irrelevant",
+    "ticket-poll",
+    "ticket-slow-stuck",
+    "ticket-irrelevant",
+    "build-poll",
+    "build-slow-stuck",
+    "build-irrelevant",
+    "export-poll",
+    "export-slow-stuck",
+    "export-irrelevant",
+    "invoice-poll",
+    "invoice-slow-stuck",
+    "invoice-irrelevant",
+    "booking-poll",
+    "booking-slow-stuck",
+    "booking-irrelevant",
+    "deployment-poll",
+    "deployment-slow-stuck",
+    "deployment-irrelevant",
+    "delivery-poll",
+    "delivery-slow-stuck",
+    "delivery-irrelevant",
+    "import-poll",
+    "import-slow-stuck",
+    "import-irrelevant",
+    "return-poll",
+    "return-slow-stuck",
+    "return-irrelevant",
+    "repair-poll",
+    "repair-slow-stuck",
+    "repair-irrelevant",
+    "transfer-poll",
+    "transfer-slow-stuck",
+    "transfer-irrelevant"
+  ]
+}

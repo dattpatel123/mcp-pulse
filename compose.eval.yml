@@ -1,0 +1,25 @@
+name: mcp-pulse-evaluation
+services:
+  model:
+    image: ollama/ollama:latest
+    volumes:
+      - models:/root/.ollama
+    healthcheck:
+      test: ["CMD","ollama","list"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+  checks:
+    build: .
+    working_dir: /opt/pulse
+    entrypoint: ["python","-m"]
+    command: ["benchmarks.live"]
+    environment:
+      OLLAMA_HOST: http://model:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2:3b}
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ./benchmarks:/opt/pulse/benchmarks:ro
+      - ./results:/opt/pulse/results
+volumes:
+  models:

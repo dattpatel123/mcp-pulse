@@ -1,0 +1,12 @@
+{
+  "sse": {
+    "status": "passed",
+    "echoes": 3,
+    "loop_on_third": true
+  },
+  "streamable_http": {
+    "status": "passed",
+    "echoes": 3,
+    "loop_on_third": true
+  }
+}

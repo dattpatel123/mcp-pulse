@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+*.db*
+.env*
+.next/
+node_modules/
+*.tsbuildinfo
+work/
+outputs/

@@ -1,0 +1,23 @@
+{
+  "ollama": {
+    "status": "passed",
+    "model": "llama3.2:3b",
+    "verdicts": [
+      {
+        "case": "shipment-simple",
+        "score": 0.8,
+        "alerts": [],
+        "matches_label": true
+      },
+      {
+        "case": "shipment-hidden-error",
+        "score": 0.0,
+        "alerts": [
+          "TOOL_FAILURE_SILENT",
+          "LOW_RELEVANCE"
+        ],
+        "matches_label": false
+      }
+    ]
+  }
+}
